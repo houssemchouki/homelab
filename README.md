@@ -82,9 +82,3 @@ Full write-up: [docs/navidrome.md](docs/navidrome.md)
 - Remote access goes through Tailscale, not port forwarding
 - No credentials or keys are stored in this repository
 
-## Next steps
-
-- Windows Server VM as an Active Directory domain controller
-- Backups to a separate disk (Proxmox Backup Server) with a documented restore test
-- Ansible playbooks to configure the Linux VMs
-- Monitoring (Zabbix or Grafana + Prometheus)
